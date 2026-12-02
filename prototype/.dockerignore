@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.git/
+.DS_Store
+.streamlit/
+frontend/
+app.py
+test_*.py
+run.sh
